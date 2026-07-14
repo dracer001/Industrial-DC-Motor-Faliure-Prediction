@@ -1,0 +1,37 @@
+{
+  "mean": [
+    38.292767664837676,
+    65.03715823940372,
+    11.528215548950131,
+    1104.1276972134435,
+    2889.9456150341684
+  ],
+  "scale": [
+    9.113624010986163,
+    3.9180478773298715,
+    9.53128812716041,
+    957.2355815496971,
+    1746.201957008944
+  ],
+  "features": [
+    "Temperature",
+    "Humidity",
+    "Voltage",
+    "Current",
+    "Vibration"
+  ],
+  "classes": [
+    "coasting",
+    "degraded",
+    "good_contact_12v",
+    "good_contact_24v",
+    "low_power",
+    "low_voltage_ok",
+    "no_contact",
+    "overload",
+    "overvoltage",
+    "partial_contact",
+    "pre_failure"
+  ],
+  "n_classes": 11
+}
